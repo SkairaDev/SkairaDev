@@ -1,6 +1,12 @@
 # Skaira assets
 
-This directory contains the visual assets used by the profile README.
+This directory contains the visual assets used by the profile README. The files under `branding/` are local copies of the original brand references from Google Drive; the originals are never modified.
+
+## Official brand references
+
+- `branding/Skaira_Logo_Original.png` — original Skaira logo.
+- `branding/Skaira_Avatar_Original.png` — original avatar with the cat and technology aesthetic.
+- `branding/Skaira_GitHub.jpg` — original GitHub presentation reference.
 
 ## Logo integration
 
