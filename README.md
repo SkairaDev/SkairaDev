@@ -1,85 +1,42 @@
 <div align="center">
-  <a href="./README.md">Castellano</a> · <a href="./README.eu.md">Euskera</a> · <a href="./README.en.md">English</a>
+  <a href="./README.md"><img src="./assets/ui/language-es.svg" alt="Castellano" /></a>
+  <a href="./README.eu.md"><img src="./assets/ui/language-eu.svg" alt="Euskara" /></a>
+  <a href="./README.en.md"><img src="./assets/ui/language-en.svg" alt="English" /></a>
+</div>
+
+<div align="center"><img src="./assets/header-es.svg" alt="Skaira — Software Developer con el logotipo oficial integrado" width="100%" /></div>
+
+<div align="center">
+  <a href="https://github.com/SkairaDev"><img src="./assets/ui/nav-github.svg" alt="GitHub" /></a>
+  <a href="https://github.com/SkairaDev/ComunidadMiralmar3"><img src="./assets/ui/nav-community.svg" alt="ComunidadMiralmar3" /></a>
+  <a href="https://github.com/SkairaDev/miralmar-dashboard"><img src="./assets/ui/nav-homeassistant.svg" alt="Home Assistant" /></a>
 </div>
 
 <div align="center">
-  <img src="./assets/skaira-header.svg" alt="Skaira — Desarrolladora de software" width="100%" />
+
+## SOBRE MÍ
+
+<span style="font-size:18px">Desarrolladora de software orientada a la creación de aplicaciones empresariales, automatización y soluciones digitales propias.</span>
+
+<img src="./assets/ui/separator.svg" alt="" width="72%" /><br />
+
+## MI UNIVERSO TECNOLÓGICO
+
+<img src="./assets/ui/tech-csharp.svg" alt="C#" width="112" />&nbsp;
+<img src="./assets/ui/tech-dotnet.svg" alt=".NET" width="112" />&nbsp;
+<img src="./assets/ui/tech-sql-server.svg" alt="SQL Server" width="112" />&nbsp;
+<img src="./assets/ui/tech-java.svg" alt="Java" width="112" />&nbsp;
+<img src="./assets/ui/tech-javascript.svg" alt="JavaScript" width="112" />&nbsp;
+<img src="./assets/ui/tech-git.svg" alt="Git" width="112" />&nbsp;
+<img src="./assets/ui/tech-home-assistant.svg" alt="Home Assistant" width="112" />&nbsp;
+<img src="./assets/ui/tech-wordpress.svg" alt="WordPress" width="112" />
+
+<img src="./assets/ui/separator.svg" alt="" width="72%" /><br />
+
+## PROYECTOS DESTACADOS
+
 </div>
 
-<div align="center">
-  <img src="./assets/branding/Skaira_Avatar_Original.png" alt="Logotipo oficial de Skaira con el gatito" width="180" />
-</div>
+<table align="center" border="0" cellpadding="8" cellspacing="0"><tr><td width="33%" valign="top"><img src="./assets/projects/ComunidadMiralmar3_Card.png" width="100%" alt="ComunidadMiralmar3" /><h3>ComunidadMiralmar3</h3><p><span style="font-size:18px">Gestión y comunicación de comunidades de propietarios.</span></p><strong>PRODUCTO PRIVADO · EN DESARROLLO</strong></td><td width="33%" valign="top"><a href="https://github.com/SkairaDev/miralmar-dashboard"><img src="./assets/projects/MiralmarDashboard_Card.png" width="100%" alt="Miralmar Dashboard" /></a><h3>Miralmar Dashboard</h3><p><span style="font-size:18px">Proyecto anterior de Home Assistant, conservado como referencia.</span></p><strong>PROYECTO CONSERVADO</strong></td><td width="33%" valign="top"><a href="https://github.com/SkairaDev/homeassistant-casa-soba"><img src="./assets/projects/CasaSoba_HomeAssistant_Card.png" width="100%" alt="Home Assistant Casa Soba" /></a><h3>Home Assistant Casa Soba</h3><p><span style="font-size:18px">Automatización del hogar con Home Assistant.</span></p><strong>PROYECTO PROPIO</strong></td></tr></table>
 
-<div align="center">
-  <a href="https://github.com/SkairaDev">GitHub</a>
-  <span> · </span>
-  <a href="https://github.com/SkairaDev/ComunidadMiralmar3">ComunidadMiralmar3</a>
-  <span> · </span>
-  <a href="https://github.com/SkairaDev/miralmar-dashboard">Home Assistant</a>
-</div>
-
-## Presentación
-
-Desarrolladora de software orientada a la creación de aplicaciones, software de gestión, automatización y productos propios. Áreas actuales: C#, .NET, SQL Server, flujos ERP y automatización práctica.
-
-## Áreas de enfoque
-
-| Área | Enfoque |
-| --- | --- |
-| Desarrollo de aplicaciones | C# · .NET |
-| Datos y software de gestión | SQL Server · ERP |
-| Automatización | Flujos de integración · Home Assistant |
-| Productos propios | Proyectos privados y experimentos con alcance práctico |
-
-Son áreas de enfoque actuales, no una afirmación de certificaciones ni una lista completa de experiencia.
-
-## Proyectos destacados
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>ComunidadMiralmar3</h3>
-      <p>Producto privado en desarrollo para la gestión y comunicación de comunidades de propietarios.</p>
-      <sub>Aplicaciones · .NET · SQL Server · flujos orientados a ERP</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Miralmar Dashboard</h3>
-      <p>Proyecto independiente de Home Assistant con control por habitaciones, voz, modos personalizados y monitorización de acuario.</p>
-      <a href="https://github.com/SkairaDev/miralmar-dashboard">Ver proyecto →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Casa Soba</h3>
-      <p>Dashboard de Home Assistant con tarjetas Mushroom y ApexCharts.</p>
-      <a href="https://github.com/SkairaDev/homeassistant-casa-soba">Ver proyecto →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Más adelante</h3>
-      <p>El perfil crecerá a medida que los productos terminados estén documentados y preparados para su presentación.</p>
-    </td>
-  </tr>
-</table>
-
-## Principios de producto
-
-- La internacionalización se diseña desde el inicio: las traducciones se centralizan y no se escriben textos de interfaz directamente en los componentes.
-- Los productos propios con potencial comercial mantienen el código fuente privado por defecto.
-- Publicamos únicamente presentaciones, capturas y demostraciones autorizadas.
-
-## Actividad de GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SkairaDev&show_icons=true&hide_border=true&bg_color=21152F&title_color=C4B5FD&text_color=F5F3FF&icon_color=8B5CF6&rank_icon=github&include_all_commits=true" alt="Estadísticas de GitHub" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkairaDev&layout=compact&hide_border=true&bg_color=21152F&title_color=C4B5FD&text_color=F5F3FF&icon_color=8B5CF6&langs_count=6" alt="Lenguajes más utilizados" height="165" />
-</div>
-
-## Identidad visual
-
-El perfil utiliza la paleta Dark Violet de Skaira:
-
-`#100B1B` fondo · `#21152F` superficie · `#8B5CF6` violeta · `#C4B5FD` lavanda · `#F5F3FF` texto
-
-El área del logotipo está preparada en [`assets/logo/`](./assets/logo/). El logotipo personalizado podrá integrarse allí cuando esté disponible.
-
-<sub>Diseño compacto, contraste cuidado y movimiento sutil.</sub>
+<div align="center"><img src="./assets/ui/footer.svg" alt="Skaira — Designed with purpose. Developed with passion" width="100%" /></div>
